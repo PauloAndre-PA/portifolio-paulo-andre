@@ -1,0 +1,21 @@
+/* Página A4 paisagem */
+.pagina {
+  width: 297mm;
+  min-height: 210mm;
+  background: var(--cor-branco);
+  margin: 16px auto;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  box-shadow: 0 4px 24px rgba(0,0,0,0.18);
+  position: relative;
+  page-break-after: always;
+}
+
+/* Conteúdo interno */
+.conteudo-interno {
+  flex: 1;
+  padding: 28px 36px;
+  display: flex;
+  flex-direction: column;
+}

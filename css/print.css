@@ -1,0 +1,17 @@
+@media print {
+  body {
+    background: white;
+  }
+
+  .pagina {
+    margin: 0;
+    box-shadow: none;
+    page-break-after: always;
+  }
+
+  /* Esconde elementos desnecessários na impressão */
+  .btn-navegacao,
+  .barra-progresso {
+    display: none !important;
+  }
+}
